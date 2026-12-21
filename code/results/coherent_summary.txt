@@ -1,0 +1,131 @@
+== results  (paper)
+  Sec. 5   max |R_hw - R_ideal|: {'dephasing': 0.0023, 'depolarizing': 0.0082}  mean: {'dephasing': 0.00021, 'depolarizing': 0.0015}
+           native attenuation per (seed, omega) 0.008..0.131, seed mean per omega 0.064..0.121
+           depolarizing at E1: R1 0.8403+-0.0436 (ideal 0.8421), R2 0.7870+-0.0354 (ideal 0.7834), R3 0.8573+-0.0000 (ideal 0.8574), R4 0.8145+-0.0000 (ideal 0.8145)
+           depolarizing at R1: R1 0.8403+-0.0436 (ideal 0.8421), R2 0.7870+-0.0355 (ideal 0.7834), R3 0.8573+-0.0000 (ideal 0.8574), R4 0.8145+-0.0000 (ideal 0.8145)
+           dephasing after E1, omega 1: R_hw 1.0150+-0.0102, amplified in 10/10 seeds (ideal 1.0154)
+  Sec. 6   trained output, fez background: accuracy (mean over seeds and segments)
+           single_enc_D3  p=0.05  exact 0.925  N=1e5 0.752  N=1e6 0.902  first N>=90%: 1000000  strength err (N>=1e5, max of medians) 1.0e-03
+           single_enc_D3  p=0.2   exact 0.925  N=1e5 0.909  N=1e6 0.929  first N>=90%: 100000  strength err (N>=1e5, max of medians) 1.5e-03
+           two_layer      p=0.05  exact 1.000  N=1e5 0.969  N=1e6 1.000  first N>=90%: 100000  strength err (N>=1e5, max of medians) 1.0e-03
+           two_layer      p=0.2   exact 1.000  N=1e5 1.000  N=1e6 1.000  first N>=90%: 3162  strength err (N>=1e5, max of medians) 1.5e-03
+           full record, fez background
+           single_enc_D3  p=0.05  exact 1.000  N=1e3 0.736  N=1e4 0.937  first N>=90%: 10000  strength err (N>=1e5) 5.0e-04
+           single_enc_D3  p=0.2   exact 1.000  N=1e3 0.945  N=1e4 0.993  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.05  exact 1.000  N=1e3 0.976  N=1e4 1.000  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.2   exact 1.000  N=1e3 1.000  N=1e4 1.000  first N>=90%: 100  strength err (N>=1e5) 1.0e-03
+           top mode after E1: max |R4 - (1-p)^4| = 2.2e-15; later segments R4 range {0.05: {'min': 0.814, 'max': 0.884}, 0.2: {'min': 0.409, 'max': 0.591}}
+           corrected-prediction error e_fez/|c|: all 0.0004..0.0148, single-encoding seeds 0 and 8 0.0021..0.0148; exact fez fit correct in 114/120
+  Sec. 7   native T1 from the odd part: median relative error (exact / 1e5 / 1e6 shots)
+           single_enc_D3  exact bias -0.015..-0.009  1e5 0.042  1e6 0.015
+           two_layer      exact bias -0.042..-0.034  1e5 0.117  1e6 0.044
+           delay location (qubit and group): accuracy, exact cut, T1 and T2 errors at a known position
+           single_enc_D3  t_d=   5us exact 0.994 (cut 0.906)  1e4 0.743  1e5 0.910  first N>=90%: 100000  T1 err exact 0.0044 / 1e5 0.0205  T2 err exact 0.0047 / 1e5 0.0695
+           single_enc_D3  t_d=  20us exact 0.994 (cut 0.906)  1e4 0.923  1e5 0.981  first N>=90%: 10000  T1 err exact 0.0047 / 1e5 0.0074  T2 err exact 0.0054 / 1e5 0.0206
+           two_layer      t_d=   5us exact 1.000 (cut 1.000)  1e4 0.995  1e5 1.000  first N>=90%: 3162  T1 err exact 0.0022 / 1e5 0.0309  T2 err exact 0.0020 / 1e5 0.0310
+           two_layer      t_d=  20us exact 1.000 (cut 1.000)  1e4 1.000  1e5 1.000  first N>=90%: 316  T1 err exact 0.0023 / 1e5 0.0096  T2 err exact 0.0022 / 1e5 0.0086
+== results/coherent_s0  {  "scale": 0.0,  "over_rotation": 0.0,  "cz_phase": 0.0,  "zz_rotation": 0.0,  "infidelity_sx": 0.00022866145761568646,  "infidelity_x": 0.00022866145761568646,  "infidelity_cz": 0.003899523687453388,  "infidelity_zz_per_layer_all_pairs": 0.0,  "calibrated_e_sx": 0.00022868757107977525,  "calibrated_e_cz": 0.0039033828523107883 }
+  Sec. 5   max |R_hw - R_ideal|: {'dephasing': 0.0023, 'depolarizing': 0.0082}  mean: {'dephasing': 0.00021, 'depolarizing': 0.0015}
+           native attenuation per (seed, omega) 0.008..0.131, seed mean per omega 0.064..0.121
+           depolarizing at E1: R1 0.8403+-0.0436 (ideal 0.8421), R2 0.7870+-0.0354 (ideal 0.7834), R3 0.8573+-0.0000 (ideal 0.8574), R4 0.8145+-0.0000 (ideal 0.8145)
+           depolarizing at R1: R1 0.8403+-0.0436 (ideal 0.8421), R2 0.7870+-0.0355 (ideal 0.7834), R3 0.8573+-0.0000 (ideal 0.8574), R4 0.8145+-0.0000 (ideal 0.8145)
+           dephasing after E1, omega 1: R_hw 1.0150+-0.0102, amplified in 10/10 seeds (ideal 1.0154)
+  Sec. 6   trained output, fez background: accuracy (mean over seeds and segments)
+           single_enc_D3  p=0.05  exact 0.925  N=1e5 0.752  N=1e6 0.902  first N>=90%: 1000000  strength err (N>=1e5, max of medians) 1.0e-03
+           single_enc_D3  p=0.2   exact 0.925  N=1e5 0.909  N=1e6 0.929  first N>=90%: 100000  strength err (N>=1e5, max of medians) 1.5e-03
+           two_layer      p=0.05  exact 1.000  N=1e5 0.969  N=1e6 1.000  first N>=90%: 100000  strength err (N>=1e5, max of medians) 1.0e-03
+           two_layer      p=0.2   exact 1.000  N=1e5 1.000  N=1e6 1.000  first N>=90%: 3162  strength err (N>=1e5, max of medians) 1.5e-03
+           full record, fez background
+           single_enc_D3  p=0.05  exact 1.000  N=1e3 0.736  N=1e4 0.937  first N>=90%: 10000  strength err (N>=1e5) 5.0e-04
+           single_enc_D3  p=0.2   exact 1.000  N=1e3 0.945  N=1e4 0.993  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.05  exact 1.000  N=1e3 0.976  N=1e4 1.000  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.2   exact 1.000  N=1e3 1.000  N=1e4 1.000  first N>=90%: 100  strength err (N>=1e5) 1.0e-03
+           top mode after E1: max |R4 - (1-p)^4| = 1.7e-15; later segments R4 range {0.05: {'min': 0.814, 'max': 0.884}, 0.2: {'min': 0.409, 'max': 0.591}}
+           corrected-prediction error e_fez/|c|: all 0.0004..0.0148, single-encoding seeds 0 and 8 0.0021..0.0148; exact fez fit correct in 114/120
+  Sec. 7   native T1 from the odd part: median relative error (exact / 1e5 / 1e6 shots)
+           single_enc_D3  exact bias -0.015..-0.009  1e5 0.042  1e6 0.015
+           two_layer      exact bias -0.042..-0.034  1e5 0.117  1e6 0.044
+           delay location (qubit and group): accuracy, exact cut, T1 and T2 errors at a known position
+           single_enc_D3  t_d=   5us exact 0.994 (cut 0.906)  1e4 0.743  1e5 0.910  first N>=90%: 100000  T1 err exact 0.0044 / 1e5 0.0205  T2 err exact 0.0047 / 1e5 0.0695
+           single_enc_D3  t_d=  20us exact 0.994 (cut 0.906)  1e4 0.923  1e5 0.981  first N>=90%: 10000  T1 err exact 0.0047 / 1e5 0.0074  T2 err exact 0.0054 / 1e5 0.0206
+           two_layer      t_d=   5us exact 1.000 (cut 1.000)  1e4 0.995  1e5 1.000  first N>=90%: 3162  T1 err exact 0.0022 / 1e5 0.0309  T2 err exact 0.0020 / 1e5 0.0310
+           two_layer      t_d=  20us exact 1.000 (cut 1.000)  1e4 1.000  1e5 1.000  first N>=90%: 316  T1 err exact 0.0023 / 1e5 0.0096  T2 err exact 0.0022 / 1e5 0.0086
+== results/coherent_s0.25  {  "scale": 0.25,  "over_rotation": 0.0075,  "cz_phase": 0.005,  "zz_rotation": 0.005,  "infidelity_sx": 0.0002380322937099999,  "infidelity_x": 0.0002380322937099999,  "infidelity_cz": 0.003903252943376123,  "infidelity_zz_per_layer_all_pairs": 2.3529068630567807e-05,  "calibrated_e_sx": 0.00022868757107977525,  "calibrated_e_cz": 0.0039033828523107883 }
+  Sec. 5   max |R_hw - R_ideal|: {'dephasing': 0.0027, 'depolarizing': 0.0082}  mean: {'dephasing': 0.00027, 'depolarizing': 0.0015}
+           native attenuation per (seed, omega) 0.002..0.131, seed mean per omega 0.064..0.121
+           depolarizing at E1: R1 0.8402+-0.0437 (ideal 0.8421), R2 0.7870+-0.0354 (ideal 0.7834), R3 0.8573+-0.0000 (ideal 0.8574), R4 0.8145+-0.0000 (ideal 0.8145)
+           depolarizing at R1: R1 0.8402+-0.0437 (ideal 0.8421), R2 0.7870+-0.0354 (ideal 0.7834), R3 0.8573+-0.0001 (ideal 0.8574), R4 0.8145+-0.0000 (ideal 0.8145)
+           dephasing after E1, omega 1: R_hw 1.0151+-0.0102, amplified in 10/10 seeds (ideal 1.0154)
+  Sec. 6   trained output, fez background: accuracy (mean over seeds and segments)
+           single_enc_D3  p=0.05  exact 0.900  N=1e5 0.736  N=1e6 0.880  first N>=90%: None  strength err (N>=1e5, max of medians) 1.0e-03
+           single_enc_D3  p=0.2   exact 0.900  N=1e5 0.884  N=1e6 0.901  first N>=90%: 1000000  strength err (N>=1e5, max of medians) 1.5e-03
+           two_layer      p=0.05  exact 1.000  N=1e5 0.963  N=1e6 1.000  first N>=90%: 100000  strength err (N>=1e5, max of medians) 1.0e-03
+           two_layer      p=0.2   exact 1.000  N=1e5 1.000  N=1e6 1.000  first N>=90%: 3162  strength err (N>=1e5, max of medians) 1.5e-03
+           full record, fez background
+           single_enc_D3  p=0.05  exact 1.000  N=1e3 0.735  N=1e4 0.942  first N>=90%: 10000  strength err (N>=1e5) 5.0e-04
+           single_enc_D3  p=0.2   exact 1.000  N=1e3 0.945  N=1e4 0.994  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.05  exact 1.000  N=1e3 0.975  N=1e4 1.000  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.2   exact 1.000  N=1e3 1.000  N=1e4 1.000  first N>=90%: 100  strength err (N>=1e5) 1.0e-03
+           top mode after E1: max |R4 - (1-p)^4| = 6.1e-05; later segments R4 range {0.05: {'min': 0.814, 'max': 0.884}, 0.2: {'min': 0.409, 'max': 0.591}}
+           corrected-prediction error e_fez/|c|: all 0.0005..0.0149, single-encoding seeds 0 and 8 0.0021..0.0149; exact fez fit correct in 112/120
+  Sec. 7   native T1 from the odd part: median relative error (exact / 1e5 / 1e6 shots)
+           single_enc_D3  exact bias -0.240..+0.828  1e5 0.121  1e6 0.117
+           two_layer      exact bias -0.370..+5.590  1e5 0.331  1e6 0.347
+           delay location (qubit and group): accuracy, exact cut, T1 and T2 errors at a known position
+           single_enc_D3  t_d=   5us exact 0.994 (cut 0.919)  1e4 0.739  1e5 0.909  first N>=90%: 100000  T1 err exact 0.0050 / 1e5 0.0214  T2 err exact 0.0092 / 1e5 0.0682
+           single_enc_D3  t_d=  20us exact 0.994 (cut 0.919)  1e4 0.919  1e5 0.981  first N>=90%: 10000  T1 err exact 0.0052 / 1e5 0.0075  T2 err exact 0.0101 / 1e5 0.0224
+           two_layer      t_d=   5us exact 1.000 (cut 1.000)  1e4 0.996  1e5 1.000  first N>=90%: 3162  T1 err exact 0.0057 / 1e5 0.0305  T2 err exact 0.0037 / 1e5 0.0300
+           two_layer      t_d=  20us exact 1.000 (cut 1.000)  1e4 1.000  1e5 1.000  first N>=90%: 316  T1 err exact 0.0060 / 1e5 0.0106  T2 err exact 0.0040 / 1e5 0.0095
+== results/coherent_s1  {  "scale": 1.0,  "over_rotation": 0.03,  "cz_phase": 0.02,  "zz_rotation": 0.02,  "infidelity_sx": 0.00037858429322101816,  "infidelity_x": 0.00037858429322101816,  "infidelity_cz": 0.00395918991761024,  "infidelity_zz_per_layer_all_pairs": 0.000376382757813154,  "calibrated_e_sx": 0.00022868757107977525,  "calibrated_e_cz": 0.0039033828523107883 }
+  Sec. 5   max |R_hw - R_ideal|: {'dephasing': 0.007, 'depolarizing': 0.0099}  mean: {'dephasing': 0.00076, 'depolarizing': 0.00196}
+           native attenuation per (seed, omega) -0.028..0.147, seed mean per omega 0.064..0.129
+           depolarizing at E1: R1 0.8399+-0.0437 (ideal 0.8421), R2 0.7876+-0.0349 (ideal 0.7834), R3 0.8572+-0.0001 (ideal 0.8574), R4 0.8144+-0.0001 (ideal 0.8145)
+           depolarizing at R1: R1 0.8398+-0.0437 (ideal 0.8421), R2 0.7876+-0.0349 (ideal 0.7834), R3 0.8571+-0.0003 (ideal 0.8574), R4 0.8144+-0.0001 (ideal 0.8145)
+           dephasing after E1, omega 1: R_hw 1.0142+-0.0098, amplified in 10/10 seeds (ideal 1.0154)
+  Sec. 6   trained output, fez background: accuracy (mean over seeds and segments)
+           single_enc_D3  p=0.05  exact 0.800  N=1e5 0.686  N=1e6 0.788  first N>=90%: None  strength err (N>=1e5, max of medians) 1.0e-03
+           single_enc_D3  p=0.2   exact 0.850  N=1e5 0.797  N=1e6 0.832  first N>=90%: None  strength err (N>=1e5, max of medians) 1.5e-03
+           two_layer      p=0.05  exact 1.000  N=1e5 0.966  N=1e6 1.000  first N>=90%: 100000  strength err (N>=1e5, max of medians) 1.0e-03
+           two_layer      p=0.2   exact 1.000  N=1e5 1.000  N=1e6 1.000  first N>=90%: 10000  strength err (N>=1e5, max of medians) 1.5e-03
+           full record, fez background
+           single_enc_D3  p=0.05  exact 1.000  N=1e3 0.733  N=1e4 0.936  first N>=90%: 10000  strength err (N>=1e5) 5.0e-04
+           single_enc_D3  p=0.2   exact 1.000  N=1e3 0.941  N=1e4 0.996  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.05  exact 1.000  N=1e3 0.979  N=1e4 1.000  first N>=90%: 1000  strength err (N>=1e5) 5.0e-04
+           two_layer      p=0.2   exact 1.000  N=1e3 1.000  N=1e4 1.000  first N>=90%: 100  strength err (N>=1e5) 1.0e-03
+           top mode after E1: max |R4 - (1-p)^4| = 3.4e-04; later segments R4 range {0.05: {'min': 0.814, 'max': 0.884}, 0.2: {'min': 0.409, 'max': 0.591}}
+           corrected-prediction error e_fez/|c|: all 0.0008..0.0375, single-encoding seeds 0 and 8 0.0020..0.0157; exact fez fit correct in 106/120
+  Sec. 7   native T1 from the odd part: median relative error (exact / 1e5 / 1e6 shots)
+           single_enc_D3  exact bias -13.836..+1.078  1e5 0.493  1e6 0.496
+           two_layer      exact bias -17.050..+0.600  1e5 0.686  1e6 0.687
+           delay location (qubit and group): accuracy, exact cut, T1 and T2 errors at a known position
+           single_enc_D3  t_d=   5us exact 0.950 (cut 0.769)  1e4 0.734  1e5 0.887  first N>=90%: 316228  T1 err exact 0.0096 / 1e5 0.0227  T2 err exact 0.0277 / 1e5 0.0808
+           single_enc_D3  t_d=  20us exact 0.950 (cut 0.775)  1e4 0.899  1e5 0.944  first N>=90%: 31623  T1 err exact 0.0100 / 1e5 0.0105  T2 err exact 0.0308 / 1e5 0.0495
+           two_layer      t_d=   5us exact 1.000 (cut 0.992)  1e4 0.996  1e5 1.000  first N>=90%: 3162  T1 err exact 0.0210 / 1e5 0.0354  T2 err exact 0.0137 / 1e5 0.0332
+           two_layer      t_d=  20us exact 1.000 (cut 0.992)  1e4 1.000  1e5 1.000  first N>=90%: 316  T1 err exact 0.0223 / 1e5 0.0229  T2 err exact 0.0146 / 1e5 0.0163
+== results/coherent_s1_zz  {  "scale": 1.0,  "over_rotation": 0.0,  "cz_phase": 0.0,  "zz_rotation": 0.02,  "infidelity_sx": 0.00022866145761568646,  "infidelity_x": 0.00022866145761568646,  "infidelity_cz": 0.003899523687453388,  "infidelity_zz_per_layer_all_pairs": 0.000376382757813154,  "calibrated_e_sx": 0.00022868757107977525,  "calibrated_e_cz": 0.0039033828523107883 }
+  Sec. 7   native T1 from the odd part: median relative error (exact / 1e5 / 1e6 shots)
+           single_enc_D3  exact bias -1.742..+14.296  1e5 0.577  1e6 0.576
+           two_layer      exact bias -3.112..+0.950  1e5 0.872  1e6 0.851
+           delay location (qubit and group): accuracy, exact cut, T1 and T2 errors at a known position
+           single_enc_D3  t_d=   5us exact 0.931 (cut 0.744)  1e4 0.724  1e5 0.882  first N>=90%: 316228  T1 err exact 0.0091 / 1e5 0.0226  T2 err exact 0.0366 / 1e5 0.0848
+           single_enc_D3  t_d=  20us exact 0.938 (cut 0.750)  1e4 0.893  1e5 0.930  first N>=90%: 31623  T1 err exact 0.0094 / 1e5 0.0100  T2 err exact 0.0410 / 1e5 0.0492
+           two_layer      t_d=   5us exact 1.000 (cut 0.992)  1e4 0.996  1e5 1.000  first N>=90%: 3162  T1 err exact 0.0145 / 1e5 0.0347  T2 err exact 0.0077 / 1e5 0.0307
+           two_layer      t_d=  20us exact 1.000 (cut 0.992)  1e4 1.000  1e5 1.000  first N>=90%: 316  T1 err exact 0.0151 / 1e5 0.0171  T2 err exact 0.0084 / 1e5 0.0111
+== results/coherent_s1_cz  {  "scale": 1.0,  "over_rotation": 0.0,  "cz_phase": 0.02,  "zz_rotation": 0.0,  "infidelity_sx": 0.00022866145761568646,  "infidelity_x": 0.00022866145761568646,  "infidelity_cz": 0.00395918991761024,  "infidelity_zz_per_layer_all_pairs": 0.0,  "calibrated_e_sx": 0.00022868757107977525,  "calibrated_e_cz": 0.0039033828523107883 }
+  Sec. 7   native T1 from the odd part: median relative error (exact / 1e5 / 1e6 shots)
+           single_enc_D3  exact bias -0.409..+0.578  1e5 0.164  1e6 0.162
+           two_layer      exact bias -0.387..+0.427  1e5 0.278  1e6 0.275
+           delay location (qubit and group): accuracy, exact cut, T1 and T2 errors at a known position
+           single_enc_D3  t_d=   5us exact 0.981 (cut 0.844)  1e4 0.741  1e5 0.904  first N>=90%: 100000  T1 err exact 0.0066 / 1e5 0.0215  T2 err exact 0.0185 / 1e5 0.0687
+           single_enc_D3  t_d=  20us exact 0.981 (cut 0.844)  1e4 0.917  1e5 0.964  first N>=90%: 10000  T1 err exact 0.0070 / 1e5 0.0085  T2 err exact 0.0209 / 1e5 0.0299
+           two_layer      t_d=   5us exact 1.000 (cut 1.000)  1e4 0.996  1e5 1.000  first N>=90%: 3162  T1 err exact 0.0035 / 1e5 0.0307  T2 err exact 0.0031 / 1e5 0.0309
+           two_layer      t_d=  20us exact 1.000 (cut 1.000)  1e4 1.000  1e5 1.000  first N>=90%: 316  T1 err exact 0.0037 / 1e5 0.0098  T2 err exact 0.0034 / 1e5 0.0090
+== results/coherent_s1_over  {  "scale": 1.0,  "over_rotation": 0.03,  "cz_phase": 0.0,  "zz_rotation": 0.0,  "infidelity_sx": 0.00037858429322101816,  "infidelity_x": 0.00037858429322101816,  "infidelity_cz": 0.003899523687453388,  "infidelity_zz_per_layer_all_pairs": 0.0,  "calibrated_e_sx": 0.00022868757107977525,  "calibrated_e_cz": 0.0039033828523107883 }
+  Sec. 7   native T1 from the odd part: median relative error (exact / 1e5 / 1e6 shots)
+           single_enc_D3  exact bias -0.024..-0.002  1e5 0.043  1e6 0.016
+           two_layer      exact bias -0.495..+0.539  1e5 0.188  1e6 0.180
+           delay location (qubit and group): accuracy, exact cut, T1 and T2 errors at a known position
+           single_enc_D3  t_d=   5us exact 0.988 (cut 0.856)  1e4 0.738  1e5 0.902  first N>=90%: 100000  T1 err exact 0.0059 / 1e5 0.0215  T2 err exact 0.0111 / 1e5 0.0693
+           single_enc_D3  t_d=  20us exact 0.988 (cut 0.856)  1e4 0.916  1e5 0.964  first N>=90%: 10000  T1 err exact 0.0062 / 1e5 0.0085  T2 err exact 0.0120 / 1e5 0.0272
+           two_layer      t_d=   5us exact 1.000 (cut 1.000)  1e4 0.996  1e5 1.000  first N>=90%: 3162  T1 err exact 0.0151 / 1e5 0.0346  T2 err exact 0.0097 / 1e5 0.0322
+           two_layer      t_d=  20us exact 1.000 (cut 1.000)  1e4 1.000  1e5 1.000  first N>=90%: 316  T1 err exact 0.0160 / 1e5 0.0170  T2 err exact 0.0105 / 1e5 0.0125

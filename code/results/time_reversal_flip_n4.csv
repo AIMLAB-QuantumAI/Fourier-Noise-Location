@@ -1,0 +1,261 @@
+family,seed,scenario,max_violation,rel_violation
+single_enc_D3,0,clean,1.0991124790985533e-16,2.1958496547563666e-16
+single_enc_D3,0,Pauli noise at every cut,3.7367087251761353e-17,7.465342010157804e-17
+single_enc_D3,0,single-qubit coherent error at every cut,2.020792271131236e-16,4.0372173870113777e-16
+single_enc_D3,0,Pauli noise inside the first ring,1.3496221945983144e-16,2.696327706597267e-16
+single_enc_D3,0,X rotation 0.03 inside the first ring,0.022959687796515135,0.04586975717229675
+single_enc_D3,0,symmetric readout error 0.02,1.5735938937284778e-16,3.1437870772829016e-16
+single_enc_D3,0,SWAP routing with Pauli noise after every gate,6.485855210689179e-17,1.2957693772044409e-16
+single_enc_D3,0,amplitude damping 0.01 after E1,0.019687353630381595,0.039332160715521834
+single_enc_D3,0,amplitude damping 0.01 at the output,0.019750352414945098,0.039458022137318534
+single_enc_D3,0,ZZ rotation 0.01 after E1,0.0006669209553214035,0.001332400620811237
+single_enc_D3,0,CPhase(pi+0.02) in place of CZ,0.0025401379511881075,0.005074786383759923
+single_enc_D3,0,asymmetric readout error 0.01/0.03,0.03830371377443917,0.07652464899358784
+single_enc_D3,0,open chain in place of the ring,0.6038923337574997,1.206479589494789
+single_enc_D3,1,clean,1.436472547415591e-16,4.1297818826737227e-16
+single_enc_D3,1,Pauli noise at every cut,6.206335383118183e-17,1.7842882879392063e-16
+single_enc_D3,1,single-qubit coherent error at every cut,2.3124415803526705e-16,6.648146085675901e-16
+single_enc_D3,1,Pauli noise inside the first ring,1.3793854230046438e-16,3.9656594477894436e-16
+single_enc_D3,1,X rotation 0.03 inside the first ring,0.02301086815302927,0.06615501742372011
+single_enc_D3,1,symmetric readout error 0.02,1.4516808635436063e-16,4.173504979592248e-16
+single_enc_D3,1,SWAP routing with Pauli noise after every gate,7.028868573382488e-17,2.0207621887570675e-16
+single_enc_D3,1,amplitude damping 0.01 after E1,0.009610524104833092,0.027629743709718203
+single_enc_D3,1,amplitude damping 0.01 at the output,0.013694844639384949,0.039371947190718355
+single_enc_D3,1,ZZ rotation 0.01 after E1,0.0068060159658919145,0.019566932538806595
+single_enc_D3,1,CPhase(pi+0.02) in place of CZ,0.015354199252660997,0.04414250311339683
+single_enc_D3,1,asymmetric readout error 0.01/0.03,0.026559698694564857,0.07635771576381772
+single_enc_D3,1,open chain in place of the ring,0.27970899254045645,0.8041484203041297
+single_enc_D3,2,clean,1.1502526044132183e-16,2.5875625173385313e-16
+single_enc_D3,2,Pauli noise at every cut,3.1108817381519013e-17,6.998115849188766e-17
+single_enc_D3,2,single-qubit coherent error at every cut,1.6019680555167112e-16,3.6037236329869755e-16
+single_enc_D3,2,Pauli noise inside the first ring,9.819845696603338e-17,2.2090334377935254e-16
+single_enc_D3,2,X rotation 0.03 inside the first ring,0.01313474895462872,0.029547408925004445
+single_enc_D3,2,symmetric readout error 0.02,1.1188630228279524e-16,2.5169497628589114e-16
+single_enc_D3,2,SWAP routing with Pauli noise after every gate,5.1577036902917074e-17,1.1602565117725263e-16
+single_enc_D3,2,amplitude damping 0.01 after E1,0.0217936034299944,0.04902602362023038
+single_enc_D3,2,amplitude damping 0.01 at the output,0.01778449008110168,0.04000728165906927
+single_enc_D3,2,ZZ rotation 0.01 after E1,0.007212226512064897,0.01622433795635219
+single_enc_D3,2,CPhase(pi+0.02) in place of CZ,0.020858054048564178,0.04692144893531323
+single_enc_D3,2,asymmetric readout error 0.01/0.03,0.032448254279984164,0.07299430247392338
+single_enc_D3,2,open chain in place of the ring,0.312601927098828,0.7032168641090399
+single_enc_D3,3,clean,1.964148268296129e-16,3.934423229568094e-16
+single_enc_D3,3,Pauli noise at every cut,5.452263770783356e-17,1.0921534580539305e-16
+single_enc_D3,3,single-qubit coherent error at every cut,2.0221437250639733e-16,4.0505950461258943e-16
+single_enc_D3,3,Pauli noise inside the first ring,1.8544033263317552e-16,3.714591022416645e-16
+single_enc_D3,3,X rotation 0.03 inside the first ring,0.019980051204425302,0.040022425422518604
+single_enc_D3,3,symmetric readout error 0.02,1.5838319836915702e-16,3.172604354239885e-16
+single_enc_D3,3,SWAP routing with Pauli noise after every gate,6.634325141015405e-17,1.3289344480069195e-16
+single_enc_D3,3,amplitude damping 0.01 after E1,0.027424815881724303,0.05493517694837088
+single_enc_D3,3,amplitude damping 0.01 at the output,0.02405064370296227,0.04817630766392527
+single_enc_D3,3,ZZ rotation 0.01 after E1,0.00039232416333465054,0.000785872088507728
+single_enc_D3,3,CPhase(pi+0.02) in place of CZ,0.024662424425732042,0.04940177741380082
+single_enc_D3,3,asymmetric readout error 0.01/0.03,0.04388002607364991,0.087896925443407
+single_enc_D3,3,open chain in place of the ring,0.12078362110466855,0.24194399796396246
+single_enc_D3,4,clean,1.3471557853638973e-16,2.6629209416896635e-16
+single_enc_D3,4,Pauli noise at every cut,5.132241794014548e-17,1.0144895118721973e-16
+single_enc_D3,4,single-qubit coherent error at every cut,2.5910369628064585e-16,5.121699111499215e-16
+single_enc_D3,4,Pauli noise inside the first ring,1.0971896264016318e-16,2.1688131876747556e-16
+single_enc_D3,4,X rotation 0.03 inside the first ring,0.02388953706941371,0.04722241424530509
+single_enc_D3,4,symmetric readout error 0.02,1.491059156665648e-16,2.947374532864839e-16
+single_enc_D3,4,SWAP routing with Pauli noise after every gate,7.872037666798209e-17,1.5560645757850722e-16
+single_enc_D3,4,amplitude damping 0.01 after E1,0.019675960653669364,0.03889344368466247
+single_enc_D3,4,amplitude damping 0.01 at the output,0.020980419178818842,0.04147196501228149
+single_enc_D3,4,ZZ rotation 0.01 after E1,0.0013499303489083456,0.0026684054175363553
+single_enc_D3,4,CPhase(pi+0.02) in place of CZ,0.002889958729034237,0.005712577345377558
+single_enc_D3,4,asymmetric readout error 0.01/0.03,0.03828204518138523,0.07567206473947904
+single_enc_D3,4,open chain in place of the ring,0.2263180825555603,0.44736263472116367
+single_enc_D3,5,clean,1.0654772323186141e-16,2.5779186589955525e-16
+single_enc_D3,5,Pauli noise at every cut,5.92097487909921e-17,1.432577924453424e-16
+single_enc_D3,5,single-qubit coherent error at every cut,1.8657952966171512e-16,4.514285583135935e-16
+single_enc_D3,5,Pauli noise inside the first ring,9.709962428175696e-17,2.34932221566745e-16
+single_enc_D3,5,X rotation 0.03 inside the first ring,0.020087758400009863,0.048602265375572766
+single_enc_D3,5,symmetric readout error 0.02,1.214294024132103e-16,2.937980397295681e-16
+single_enc_D3,5,SWAP routing with Pauli noise after every gate,6.728996810728285e-17,1.6280785650341071e-16
+single_enc_D3,5,amplitude damping 0.01 after E1,0.016305605834662753,0.0394513596840839
+single_enc_D3,5,amplitude damping 0.01 at the output,0.01618625654751012,0.03916259447638532
+single_enc_D3,5,ZZ rotation 0.01 after E1,0.0027600451497404184,0.006677920161374523
+single_enc_D3,5,CPhase(pi+0.02) in place of CZ,0.011529831751633982,0.027896389998813637
+single_enc_D3,5,asymmetric readout error 0.01/0.03,0.03139152784971678,0.07595169837844469
+single_enc_D3,5,open chain in place of the ring,0.6636661190947813,1.605737992199528
+single_enc_D3,6,clean,1.39723991990314e-16,2.8445069920056726e-16
+single_enc_D3,6,Pauli noise at every cut,2.9923650330916097e-17,6.091869505025615e-17
+single_enc_D3,6,single-qubit coherent error at every cut,1.8167477961890505e-16,3.6985429169021254e-16
+single_enc_D3,6,Pauli noise inside the first ring,1.8194967024174087e-16,3.704139151933454e-16
+single_enc_D3,6,X rotation 0.03 inside the first ring,0.01800363274685678,0.036651872381005625
+single_enc_D3,6,symmetric readout error 0.02,1.3817630835316208e-16,2.812999182469308e-16
+single_enc_D3,6,SWAP routing with Pauli noise after every gate,5.293749646857446e-17,1.0777038123458018e-16
+single_enc_D3,6,amplitude damping 0.01 after E1,0.021498355528689145,0.043766443934853586
+single_enc_D3,6,amplitude damping 0.01 at the output,0.02069373251446874,0.04212838896857601
+single_enc_D3,6,ZZ rotation 0.01 after E1,0.004005804050138048,0.008155032981030357
+single_enc_D3,6,CPhase(pi+0.02) in place of CZ,0.021041104493275536,0.0428355703255267
+single_enc_D3,6,asymmetric readout error 0.01/0.03,0.03775847724945756,0.07686886912808408
+single_enc_D3,6,open chain in place of the ring,0.1459429939890758,0.29711137001077537
+single_enc_D3,7,clean,1.366204874065114e-16,2.745264053884994e-16
+single_enc_D3,7,Pauli noise at every cut,8.785811366968811e-17,1.7654286401560679e-16
+single_enc_D3,7,single-qubit coherent error at every cut,2.3159695367423234e-16,4.653729495338017e-16
+single_enc_D3,7,Pauli noise inside the first ring,2.2156622705211474e-16,4.452171195021675e-16
+single_enc_D3,7,X rotation 0.03 inside the first ring,0.001698847116316672,0.003413678292329135
+single_enc_D3,7,symmetric readout error 0.02,1.420594488758739e-16,2.854555022580475e-16
+single_enc_D3,7,SWAP routing with Pauli noise after every gate,6.735635105451739e-17,1.3534644244140814e-16
+single_enc_D3,7,amplitude damping 0.01 after E1,0.01958737160514354,0.039359036260564056
+single_enc_D3,7,amplitude damping 0.01 at the output,0.019650117718099692,0.03948511885014449
+single_enc_D3,7,ZZ rotation 0.01 after E1,0.0006135086566999024,0.0012327896744900935
+single_enc_D3,7,CPhase(pi+0.02) in place of CZ,0.0076182684413463354,0.01530821540889758
+single_enc_D3,7,asymmetric readout error 0.01/0.03,0.03810931921086019,0.07657720019421999
+single_enc_D3,7,open chain in place of the ring,0.05576548823630247,0.11205566105685792
+single_enc_D3,8,clean,1.6348213143890323e-16,3.266900426721247e-16
+single_enc_D3,8,Pauli noise at every cut,6.788179325285513e-17,1.3564972354622958e-16
+single_enc_D3,8,single-qubit coherent error at every cut,2.0279392288756637e-16,4.0524768510585483e-16
+single_enc_D3,8,Pauli noise inside the first ring,1.12877058290588e-16,2.2556477986364755e-16
+single_enc_D3,8,X rotation 0.03 inside the first ring,0.023718167660063304,0.04739655115070766
+single_enc_D3,8,symmetric readout error 0.02,1.4594770116865824e-16,2.9165059387855106e-16
+single_enc_D3,8,SWAP routing with Pauli noise after every gate,6.90286421064982e-17,1.3794149756237124e-16
+single_enc_D3,8,amplitude damping 0.01 after E1,0.028241989766839358,0.056436607235712206
+single_enc_D3,8,amplitude damping 0.01 at the output,0.028210176467124495,0.05637303399899261
+single_enc_D3,8,ZZ rotation 0.01 after E1,0.0004623955559102154,0.000924015502869581
+single_enc_D3,8,CPhase(pi+0.02) in place of CZ,0.0056416498706248295,0.011273836600695456
+single_enc_D3,8,asymmetric readout error 0.01/0.03,0.051468394835830364,0.10285045807264273
+single_enc_D3,8,open chain in place of the ring,0.10253807506762776,0.2049041557295809
+single_enc_D3,9,clean,2.3642899899862683e-16,5.122299281110198e-16
+single_enc_D3,9,Pauli noise at every cut,3.122502256758253e-17,6.764987007854592e-17
+single_enc_D3,9,single-qubit coherent error at every cut,2.39227562836833e-16,5.18293093626798e-16
+single_enc_D3,9,Pauli noise inside the first ring,1.5496056932295362e-16,3.3572633484270784e-16
+single_enc_D3,9,X rotation 0.03 inside the first ring,0.015898511220472273,0.03444456176707009
+single_enc_D3,9,symmetric readout error 0.02,2.2097699444962535e-16,4.787527353265926e-16
+single_enc_D3,9,SWAP routing with Pauli noise after every gate,5.1577036902917074e-17,1.11743068814981e-16
+single_enc_D3,9,amplitude damping 0.01 after E1,0.022624433017934903,0.04901645630363932
+single_enc_D3,9,amplitude damping 0.01 at the output,0.02072975711221641,0.04491158885044886
+single_enc_D3,9,ZZ rotation 0.01 after E1,0.0012572932416919538,0.0027239603835994795
+single_enc_D3,9,CPhase(pi+0.02) in place of CZ,0.02267453690736781,0.049125007757949084
+single_enc_D3,9,asymmetric readout error 0.01/0.03,0.03782385665677443,0.08194642560024377
+single_enc_D3,9,open chain in place of the ring,0.24527568198810207,0.5313965100908649
+two_layer,0,clean,9.08041165058493e-17,3.509997672740362e-16
+two_layer,0,Pauli noise at every cut,5.877015859374646e-17,2.27173753601076e-16
+two_layer,0,single-qubit coherent error at every cut,2.0206364052201328e-16,7.810691136805727e-16
+two_layer,0,Pauli noise inside the first ring,1.0203949608775759e-16,3.9442968840796666e-16
+two_layer,0,X rotation 0.03 inside the first ring,0.010292785607418755,0.039786360925309044
+two_layer,0,symmetric readout error 0.02,1.0152208857194485e-16,3.924296698556755e-16
+two_layer,0,SWAP routing with Pauli noise after every gate,5.2498916975073527e-17,2.0293251395935056e-16
+two_layer,0,amplitude damping 0.01 after E1,0.0094449355349532,0.03650902957106901
+two_layer,0,amplitude damping 0.01 at the output,0.00948741734228301,0.03667324133877212
+two_layer,0,ZZ rotation 0.01 after E1,0.0068201912059202095,0.026363182839714273
+two_layer,0,CPhase(pi+0.02) in place of CZ,0.009425425372741542,0.03643361380073519
+two_layer,0,asymmetric readout error 0.01/0.03,0.01839983969412462,0.0711238619903459
+two_layer,0,open chain in place of the ring,0.20429656361908247,0.789700390736846
+two_layer,1,clean,7.645093845980274e-17,3.071286384167479e-16
+two_layer,1,Pauli noise at every cut,5.247283042424169e-17,2.1080066885698026e-16
+two_layer,1,single-qubit coherent error at every cut,1.3668035872266426e-16,5.490900872966584e-16
+two_layer,1,Pauli noise inside the first ring,5.721958498152797e-17,2.2986994771016737e-16
+two_layer,1,X rotation 0.03 inside the first ring,0.009870258780227199,0.039652085390502245
+two_layer,1,symmetric readout error 0.02,1.1236938283130691e-16,4.514248777581144e-16
+two_layer,1,SWAP routing with Pauli noise after every gate,3.300568476332699e-17,1.3259472317273078e-16
+two_layer,1,amplitude damping 0.01 after E1,0.010438621822982412,0.041935387217327966
+two_layer,1,amplitude damping 0.01 at the output,0.008756183710978199,0.0351764783409904
+two_layer,1,ZZ rotation 0.01 after E1,0.005766219645683305,0.023164806400928325
+two_layer,1,CPhase(pi+0.02) in place of CZ,0.007521027370876065,0.030214447885774442
+two_layer,1,asymmetric readout error 0.01/0.03,0.016981689621291065,0.068221048903739
+two_layer,1,open chain in place of the ring,0.21979711604627017,0.8829975189214055
+two_layer,2,clean,6.206335383118183e-17,2.1183251400075162e-16
+two_layer,2,Pauli noise at every cut,6.199058067287446e-17,2.11584127148859e-16
+two_layer,2,single-qubit coherent error at every cut,1.2566871346510768e-16,4.2892814940302343e-16
+two_layer,2,Pauli noise inside the first ring,6.754849274522557e-17,2.305542023092146e-16
+two_layer,2,X rotation 0.03 inside the first ring,0.010101953565979654,0.034479641980372476
+two_layer,2,symmetric readout error 0.02,6.168033687123732e-17,2.105252136290916e-16
+two_layer,2,SWAP routing with Pauli noise after every gate,3.6068588937495765e-17,1.231080726296601e-16
+two_layer,2,amplitude damping 0.01 after E1,0.008651960233795785,0.029530574392495602
+two_layer,2,amplitude damping 0.01 at the output,0.015192082257910607,0.05185309492543964
+two_layer,2,ZZ rotation 0.01 after E1,0.003759381767135367,0.01283139311141717
+two_layer,2,CPhase(pi+0.02) in place of CZ,0.0042621284005279585,0.01454735070447042
+two_layer,2,asymmetric readout error 0.01/0.03,0.02770818661827257,0.0945726337270822
+two_layer,2,open chain in place of the ring,0.3046044711001551,1.0396655498916412
+two_layer,3,clean,7.919159918457851e-17,4.0696826475684117e-16
+two_layer,3,Pauli noise at every cut,2.972060244453112e-17,1.527351654584867e-16
+two_layer,3,single-qubit coherent error at every cut,8.326672684688674e-17,4.2791048148776864e-16
+two_layer,3,Pauli noise inside the first ring,1.0251026904199821e-16,5.268036855088922e-16
+two_layer,3,X rotation 0.03 inside the first ring,0.016128502617771646,0.08288491192332059
+two_layer,3,symmetric readout error 0.02,7.36185250743806e-17,3.783280513586731e-16
+two_layer,3,SWAP routing with Pauli noise after every gate,3.141717836627692e-17,1.614539256048986e-16
+two_layer,3,amplitude damping 0.01 after E1,0.00628845442024288,0.03231657662883896
+two_layer,3,amplitude damping 0.01 at the output,0.009006189236051622,0.04628310632955906
+two_layer,3,ZZ rotation 0.01 after E1,0.008563988181050924,0.04401062038559136
+two_layer,3,CPhase(pi+0.02) in place of CZ,0.0071491699452331,0.036739822367798054
+two_layer,3,asymmetric readout error 0.01/0.03,0.01642647484282664,0.08441620110834794
+two_layer,3,open chain in place of the ring,0.37114509885051156,1.9073270196267584
+two_layer,4,clean,8.833473575160799e-17,3.315904718751875e-16
+two_layer,4,Pauli noise at every cut,4.3885418357208765e-17,1.6473685530034515e-16
+two_layer,4,single-qubit coherent error at every cut,1.2412670766236366e-16,4.659461899768843e-16
+two_layer,4,Pauli noise inside the first ring,5.594315114139762e-17,2.099991099460927e-16
+two_layer,4,X rotation 0.03 inside the first ring,0.01063970228710789,0.039939259137132754
+two_layer,4,symmetric readout error 0.02,8.391472671209643e-17,3.1499866491913903e-16
+two_layer,4,SWAP routing with Pauli noise after every gate,3.791957380146291e-17,1.4234229901915112e-16
+two_layer,4,amplitude damping 0.01 after E1,0.0076842370112981135,0.02884504894815106
+two_layer,4,amplitude damping 0.01 at the output,0.01089841005763054,0.04091039502128376
+two_layer,4,ZZ rotation 0.01 after E1,0.0036841850590796535,0.013829674723326489
+two_layer,4,CPhase(pi+0.02) in place of CZ,0.005601394670410479,0.02102648619613673
+two_layer,4,asymmetric readout error 0.01/0.03,0.01987754773581549,0.07461623536153093
+two_layer,4,open chain in place of the ring,0.3778777772634841,1.4184756359749997
+two_layer,5,clean,8.542522420166517e-17,3.7287852129892434e-16
+two_layer,5,Pauli noise at every cut,5.599691679642254e-17,2.444248490710069e-16
+two_layer,5,single-qubit coherent error at every cut,1.2412670766236366e-16,5.418093266876532e-16
+two_layer,5,Pauli noise inside the first ring,5.815852873680767e-17,2.5386021984685785e-16
+two_layer,5,X rotation 0.03 inside the first ring,0.012500892403967331,0.054566017450586125
+two_layer,5,symmetric readout error 0.02,1.0287656145845605e-16,4.490530808837988e-16
+two_layer,5,SWAP routing with Pauli noise after every gate,3.943563013612575e-17,1.7213533343425786e-16
+two_layer,5,amplitude damping 0.01 after E1,0.012244139866940135,0.053445300387901705
+two_layer,5,amplitude damping 0.01 at the output,0.009744514210439752,0.042534509959112315
+two_layer,5,ZZ rotation 0.01 after E1,0.006575065412701845,0.028699961767079275
+two_layer,5,CPhase(pi+0.02) in place of CZ,0.005679531301732998,0.024790982444034063
+two_layer,5,asymmetric readout error 0.01/0.03,0.01832577144442666,0.07999143838040598
+two_layer,5,open chain in place of the ring,0.26103798415250207,1.1394229098404833
+two_layer,6,clean,1.1103267813128674e-16,5.45551712394493e-16
+two_layer,6,Pauli noise at every cut,4.8630425761058475e-17,2.3894237709954853e-16
+two_layer,6,single-qubit coherent error at every cut,1.3861515234923195e-16,6.810763731964631e-16
+two_layer,6,Pauli noise inside the first ring,6.369057972232327e-17,3.1293944643780117e-16
+two_layer,6,X rotation 0.03 inside the first ring,0.013289738917008761,0.06529825223955302
+two_layer,6,symmetric readout error 0.02,1.1133573866525773e-16,5.470407802621667e-16
+two_layer,6,SWAP routing with Pauli noise after every gate,4.1233906303300403e-17,2.0260006847606528e-16
+two_layer,6,amplitude damping 0.01 after E1,0.007676666338134546,0.03771879177136019
+two_layer,6,amplitude damping 0.01 at the output,0.009973332822223126,0.049003310475953236
+two_layer,6,ZZ rotation 0.01 after E1,0.008596779142356285,0.04223970511315794
+two_layer,6,CPhase(pi+0.02) in place of CZ,0.006760207148916576,0.03321583022497334
+two_layer,6,asymmetric readout error 0.01/0.03,0.018190024720711566,0.08937548208238782
+two_layer,6,open chain in place of the ring,0.3253676702838032,1.5986725049651698
+two_layer,7,clean,1.0551910960100405e-16,4.498095448055653e-16
+two_layer,7,Pauli noise at every cut,3.630666160502673e-17,1.5476896072871498e-16
+two_layer,7,single-qubit coherent error at every cut,1.0103182026100664e-16,4.3068101365071283e-16
+two_layer,7,Pauli noise inside the first ring,5.594315114139762e-17,2.384758878752097e-16
+two_layer,7,X rotation 0.03 inside the first ring,0.010351466041319222,0.044126492781472085
+two_layer,7,symmetric readout error 0.02,8.886119947416683e-17,3.7879978174087235e-16
+two_layer,7,SWAP routing with Pauli noise after every gate,2.668410774715805e-17,1.1374969334632834e-16
+two_layer,7,amplitude damping 0.01 after E1,0.00771672459547931,0.03289504991851666
+two_layer,7,amplitude damping 0.01 at the output,0.008692180630028506,0.03705324871812291
+two_layer,7,ZZ rotation 0.01 after E1,0.006512542390501623,0.027761831380830843
+two_layer,7,CPhase(pi+0.02) in place of CZ,0.006311267848600374,0.02690383314320462
+two_layer,7,asymmetric readout error 0.01/0.03,0.015854140252369316,0.06758343239596457
+two_layer,7,open chain in place of the ring,0.2919258447280176,1.2444289174786618
+two_layer,8,clean,8.326672684688674e-17,4.271260324861037e-16
+two_layer,8,Pauli noise at every cut,3.306514457571285e-17,1.6961137480729117e-16
+two_layer,8,single-qubit coherent error at every cut,1.3668035872266426e-16,7.011172595668297e-16
+two_layer,8,Pauli noise inside the first ring,4.5102810375396984e-17,2.3135993426330616e-16
+two_layer,8,X rotation 0.03 inside the first ring,0.011700303145076191,0.06001801980796758
+two_layer,8,symmetric readout error 0.02,9.437916079723832e-17,4.84128511197743e-16
+two_layer,8,SWAP routing with Pauli noise after every gate,4.5081727358726654e-17,2.31251786560085e-16
+two_layer,8,amplitude damping 0.01 after E1,0.009414598001404303,0.048293238416657794
+two_layer,8,amplitude damping 0.01 at the output,0.01048611622993265,0.05378971158209677
+two_layer,8,ZZ rotation 0.01 after E1,0.007344427336873987,0.037674065356860555
+two_layer,8,CPhase(pi+0.02) in place of CZ,0.007160044060594277,0.03672825062105428
+two_layer,8,asymmetric readout error 0.01/0.03,0.01912943932133591,0.0981266086756401
+two_layer,8,open chain in place of the ring,0.2196350458083203,1.1266426490321328
+two_layer,9,clean,8.617927446923233e-17,4.2001128640923573e-16
+two_layer,9,Pauli noise at every cut,6.091325314316692e-17,2.9687246695453476e-16
+two_layer,9,single-qubit coherent error at every cut,1.1665612319846562e-16,5.685460764652256e-16
+two_layer,9,Pauli noise inside the first ring,6.206335383118183e-17,3.024777040889661e-16
+two_layer,9,X rotation 0.03 inside the first ring,0.00967715100405614,0.04716345858122948
+two_layer,9,symmetric readout error 0.02,7.244417918960238e-17,3.530706551161467e-16
+two_layer,9,SWAP routing with Pauli noise after every gate,3.361325507372207e-17,1.638206702350013e-16
+two_layer,9,amplitude damping 0.01 after E1,0.0096848317363169,0.047200892108690405
+two_layer,9,amplitude damping 0.01 at the output,0.01144717345291059,0.05579000377199925
+two_layer,9,ZZ rotation 0.01 after E1,0.004832037467538184,0.02354986492074626
+two_layer,9,CPhase(pi+0.02) in place of CZ,0.00700043799411843,0.03411798237391175
+two_layer,9,asymmetric readout error 0.01/0.03,0.020879488621796723,0.10176020777175104
+two_layer,9,open chain in place of the ring,0.2564122145682049,1.2496742953003426

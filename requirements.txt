@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+# Packages the code imports, at the versions the results were computed with (CPython 3.10.20, Linux).
+# torch is used to train the circuits (code/location_sweep.py); the other scripts load the stored models.
+numpy==2.2.6
+scipy==1.15.2
+pandas==2.3.3
+matplotlib==3.10.8
+torch==2.11.0
+qiskit==2.4.1
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.48.0

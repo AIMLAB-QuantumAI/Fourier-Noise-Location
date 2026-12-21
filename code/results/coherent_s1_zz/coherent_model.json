@@ -1,0 +1,12 @@
+{
+ "scale": 1.0,
+ "over_rotation": 0.0,
+ "cz_phase": 0.0,
+ "zz_rotation": 0.02,
+ "infidelity_sx": 0.00022866145761568646,
+ "infidelity_x": 0.00022866145761568646,
+ "infidelity_cz": 0.003899523687453388,
+ "infidelity_zz_per_layer_all_pairs": 0.000376382757813154,
+ "calibrated_e_sx": 0.00022868757107977525,
+ "calibrated_e_cz": 0.0039033828523107883
+}

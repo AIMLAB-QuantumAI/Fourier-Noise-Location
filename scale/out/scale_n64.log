@@ -1,0 +1,3 @@
+n=64 D=2 circuits=30 (279 s) -> out/scale_n64_D2.npz
+  N at 90% per circuit: median 42, max 58, missing 0
+  fingerprint time per circuit (s): median 0.05; pair time median 36.1
