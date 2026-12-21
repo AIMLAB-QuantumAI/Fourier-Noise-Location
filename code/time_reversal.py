@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Time reversal of rotation and CZ-ring circuits (Sec. 7, "Time Reversal and Non-Unital Noise"; Table 2).
+"""Time reversal of rotation and CZ-ring circuits (Sec. 7, "Time Reversal and Non-Unital Noise"; Table 3).
 
 The antiunitary map Theta = Y^{(x)n} K commutes with single-qubit gates and with CZ layers on graphs of even degree,
 and maps every Pauli string P to (-1)^{wt P} P. For the circuits of the paper this gives the flip relation

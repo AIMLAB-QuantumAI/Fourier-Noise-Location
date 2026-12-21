@@ -1,4 +1,4 @@
-"""Table 1 of the paper (Sec. 6): shots with the measured Gamma (Xi in the paper), depth D*(n) at which E|c_1|^2 (single Z0) reaches 2x its
+"""Table 2 of the paper (Sec. 6): shots with the measured Gamma (Xi in the paper), depth D*(n) at which E|c_1|^2 (single Z0) reaches 2x its
 floor, and the largest n separable for a budget N (typical circuit, middle segment, p = 0.05, K = 16, delta = 0.1)."""
 import sys
 from math import comb, log

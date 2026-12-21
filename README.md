@@ -25,7 +25,7 @@ Fourier-Noise-Location/
 ├── code/                    trained four- and eight-qubit circuits, noise sweeps, location and time-reversal tests (Secs. 5 to 7)
 │   └── results/             stored results, including the trained models model_*.npz
 ├── theory/
-│   ├── support_chain/       support Markov chain of random rotation and CZ-ring layers (Lemma 2, Theorem 3, Table 1)
+│   ├── support_chain/       support Markov chain of random rotation and CZ-ring layers (Lemma 2, Theorem 3, Table 2)
 │   └── local_record/        local record (Theorem 4): exact means, Monte Carlo over random circuits, shots at small n
 ├── scale/                   location from the local record with up to 1024 qubits (Fig. 4)
 │   └── out/                 stored results
@@ -43,13 +43,13 @@ Run every script from its own folder.
 | Fake-backend noise (Sec. 5) | `code/fakefez_sweep.py` | `code/results/fakefez_*.csv` |
 | Scrambling layers (Sec. 5) | `code/two_design.py`, `theory/support_chain/apply_trained.py` | `code/results/two_design_n4*.csv`, `theory/support_chain/trained_exact_n4.csv` |
 | Fig. 3 (Sec. 6) | `code/noise_location.py`, `code/noise_location_record.py`, `code/noise_location_shots.py`, `code/plot_noise_location.py` | `code/results/noise_location_*_n4.csv` |
-| Table 1 (Sec. 6) | `theory/support_chain/sep.py`, `gamma16.py`, `sep_final.py` | `sep_scale.csv`, `gamma16_out.txt`, `sep_final.csv` in `theory/support_chain/` |
+| Table 2 (Sec. 6) | `theory/support_chain/sep.py`, `gamma16.py`, `sep_final.py` | `sep_scale.csv`, `gamma16_out.txt`, `sep_final.csv` in `theory/support_chain/` |
 | Theorem 4 (Sec. 6) | `theory/local_record/local_exact.py`, `local_mc.py`, `mc_stats.py`, `shots_sim.py` | `local_exact.json`, `mc_stats.json`, `mc/shots_n*_D3.json` in `theory/local_record/` |
 | Fig. 4 (Sec. 6) | `scale/validate_small.py`, `scale/run_scale.py`, `scale/analyze.py` | `scale/out/` |
-| Table 2, Fig. 5 (Sec. 7) | `code/time_reversal.py`, `code/plot_time_reversal.py` | `code/results/time_reversal_*_n4.csv` |
+| Table 3, Fig. 5 (Sec. 7) | `code/time_reversal.py`, `code/plot_time_reversal.py` | `code/results/time_reversal_*_n4.csv` |
 | Coherent errors (Secs. 5 to 7) | `code/coherent_background.py`, `code/coherent_summary.py` | `code/results/coherent_s*/`, `code/results/coherent_summary.txt` |
 
-The remaining scripts of `theory/support_chain/` check the support chain against independent calculations (`check_chain.py`), compute its spectral gap (`gap.py`, `gap_big.py`, `gap_sym.py`, `lam_eff.py`), and evaluate single draws and the bounds behind Table 1 (`single_draw.py`, `sep_fix.py`). `theory/local_record/xi_shallow.py` and `feas.py` evaluate the anticoncentration constant and the separation of the local record at shallow depth.
+The remaining scripts of `theory/support_chain/` check the support chain against independent calculations (`check_chain.py`), compute its spectral gap (`gap.py`, `gap_big.py`, `gap_sym.py`, `lam_eff.py`), and evaluate single draws and the bounds behind Table 2 (`single_draw.py`, `sep_fix.py`). `theory/local_record/xi_shallow.py` and `feas.py` evaluate the anticoncentration constant and the separation of the local record at shallow depth.
 
 ## Drawing the figures from the stored results
 
@@ -62,7 +62,7 @@ cd ../scale
 python analyze.py                # Fig. 4 -> out/fig_local_record_scale.pdf, and the numbers quoted in Sec. 6
 ```
 
-Table 1 is `theory/support_chain/sep_final.csv`. Table 2 lists, for each noise type and circuit family, the largest `max_violation` over the ten seeds in `code/results/time_reversal_flip_n4.csv`. Its first row is the largest value over the scenarios `clean`, `Pauli noise at every cut`, `Pauli noise inside the first ring`, `single-qubit coherent error at every cut`, `symmetric readout error 0.02` and `SWAP routing with Pauli noise after every gate`.
+Table 2 is `theory/support_chain/sep_final.csv`. Table 3 lists, for each noise type and circuit family, the largest `max_violation` over the ten seeds in `code/results/time_reversal_flip_n4.csv`. Its first row is the largest value over the scenarios `clean`, `Pauli noise at every cut`, `Pauli noise inside the first ring`, `single-qubit coherent error at every cut`, `symmetric readout error 0.02` and `SWAP routing with Pauli noise after every gate`.
 
 ## Running the simulations
 
@@ -87,7 +87,7 @@ cd ../theory/support_chain
 python check_chain.py
 python sep.py scale
 python gamma16.py > gamma16_out.txt
-python sep_final.py              # Table 1
+python sep_final.py              # Table 2
 python apply_trained.py 4
 
 cd ../local_record
